@@ -1,20 +1,26 @@
 import { StickerList } from "./components/StickerLIst/StickerList";
 import { Component } from "react";
+import { Choice } from "./components/Choiсe/Choiсe";
 import "./App.css";
 
 export class App extends Component {
   state = { selectedSticker: null };
 
-  selectSticker = (event) => {
-    console.log(event.target)
-    this.setState({ selectSticker: sticker });
-
+  handleSelectSticker = (sticker) => {
+    this.setState({
+      selectedSticker: sticker,
+    });
   };
-
   render() {
     return (
       <>
-        <StickerList selectSticker={this.selectSticker} />
+        <div className="app">
+          <h1 className="app__title">Sticker Pack</h1>
+          <div className="app__content">
+            <StickerList selectSticker={this.handleSelectSticker} />
+            <Choice selectedSticker={this.state.selectedSticker} />
+          </div>
+        </div>
       </>
     );
   }

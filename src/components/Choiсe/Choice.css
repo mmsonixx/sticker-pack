@@ -1,0 +1,30 @@
+.choice {
+  background: #252130;
+  border: 2px solid #a875ff;
+  border-radius: 20px;
+  padding: 25px;
+  text-align: center;
+  min-height: 300px;
+}
+
+.choice__title {
+  color: #c5a3ff;
+  font-size: 24px;
+  margin-bottom: 25px;
+}
+
+.choice__image {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+}
+
+.choice__label {
+  font-size: 20px;
+  margin-top: 15px;
+}
+
+.choice__empty {
+  color: #aaa1b8;
+  margin-top: 70px;
+}
